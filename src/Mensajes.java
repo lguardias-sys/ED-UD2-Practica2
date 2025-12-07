@@ -4,7 +4,7 @@ public class Mensajes{
 
     public void main(String[] args) {
 
-        int num = 20;
+        int num = 21;
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.println(String.format("Hello and welcome!"));
@@ -61,6 +61,8 @@ public class Mensajes{
                 return metodo01();
             case 20:
                 return metodo20();
+            case 21:
+                return metodo21();
             default:
                 return "Fuera de rango";
                 // code block
@@ -125,5 +127,8 @@ public class Mensajes{
     }
     public String metodo20 () {
         return "prueba elicia 20";
+    }
+    public String metodo21() {
+        return "prueba rosmar 21"
     }
 }
